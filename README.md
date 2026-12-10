@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://yecongwan.github.io/NaviCraft/">🌍 Project Page</a>
   &nbsp;|&nbsp;
- <a href="https://arxiv.org/pdf/2612.14469"> 📖 Paper</a>
+ <a href="https://arxiv.org/abs/2612.14469"> 📖 Paper</a>
   &nbsp;|&nbsp;
   🤗 Hugging Face
 </p>
